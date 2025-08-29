@@ -29,8 +29,8 @@ cd "$1" || { echo "No se pudo acceder al directorio $1"; exit 1; }
 # URL de la imagen a descargar (sin https:// para mostrar la validación con curl)
 path="cdn.mindmajix.com/blog/images/what-is-linux-120619.png"
 
-# Descarga del archivo usando curl
-curl -O "$path"
+# Descarga del archivo usando wget
+wget -q "$path"
 
 # Verificación del estado de la descarga
 if [ $? -ne 0 ]; then
